@@ -4,8 +4,8 @@
   <h3>An open-source, 100% ad-free YouTube Android client with Telegram aesthetics</h3>
 
   <p>
-    <a href="https://github.com/aswadhkrishna22-prog/Yougram/releases"><img src="https://img.shields.io/badge/Release-Nightly-2AABEE?style=for-the-badge&logo=android&logoColor=white" alt="Nightly Release"></a>
-    <a href="https://github.com/aswadhkrishna22-prog/Yougram/actions"><img src="https://img.shields.io/badge/CI-Automated%20Builds-success?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI"></a>
+    <a href="https://github.com/aswadhkrishna/Yougram/releases"><img src="https://img.shields.io/badge/Release-Nightly-2AABEE?style=for-the-badge&logo=android&logoColor=white" alt="Nightly Release"></a>
+    <a href="https://github.com/aswadhkrishna/Yougram/actions"><img src="https://img.shields.io/badge/CI-Automated%20Builds-success?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI"></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-000000?style=for-the-badge" alt="License"></a>
   </p>
 </div>
@@ -39,7 +39,7 @@
 
 ## 📥 Download & Installation
 
-1. Go to the [**Releases**](https://github.com/aswadhkrishna22-prog/Yougram/releases) tab.
+1. Go to the [**Releases**](https://github.com/aswadhkrishna/Yougram/releases) tab.
 2. Download the latest `Yougram.apk`.
 3. Install the APK on your Android phone (Android 8.0+ supported).
 4. Enjoy unlimited ad-free streaming!

@@ -7,7 +7,7 @@
 ---
 
 ## 1. Project Background & Identity
-- **Repository:** [`https://github.com/aswadhkrishna22-prog/Yougram.git`](https://github.com/aswadhkrishna22-prog/Yougram.git)
+- **Repository:** [`https://github.com/aswadhkrishna/Yougram.git`](https://github.com/aswadhkrishna/Yougram.git)
 - **Local Path:** `/data/data/com.termux/files/home/Yougram`
 - **Application Name:** **Yougram**
 - **Package / Application ID:** `app.yougram.android`
@@ -89,11 +89,14 @@ All automated pipelines are located in `.github/workflows/`:
 |---|---|---|---|---|---|
 | `nightly` | Pre-release | 2026-11-20 14:23 UTC | `Yougram.apk` | ~20.52 MiB | `c9ab7ddb65eb215a1508ccc88...` |
 
-Direct Nightly URL: `https://github.com/aswadhkrishna22-prog/Yougram/releases/tag/nightly`
+Direct Nightly URL: `https://github.com/aswadhkrishna/Yougram/releases/tag/nightly`
 
 ---
 
 ## 7. Changelog & Project Updates
+
+### [2026-12-03] — Update GitHub Username References
+- **Repository & Docs Sync:** Updated GitHub URLs in `README.md` and `YOUGRAM_MASTER_KNOWLEDGE.md` from `aswadhkrishna22-prog` to `aswadhkrishna`.
 
 ### [2026-11-20] — Fix CI Build: Missing String Resource in trending_row
 - **Build Fix:** Fixed `Task :app:processDebugResources FAILED` caused by missing `@string/more` resource in `trending_row.xml`.
